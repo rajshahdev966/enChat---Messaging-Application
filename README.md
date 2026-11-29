@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://your-live-url.com"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-open_enChat-2E7D32?style=for-the-badge" /></a>
+  <a href="https://en-chat-messaging-application.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-open_enChat-2E7D32?style=for-the-badge" /></a>
 </p>
 
 <p align="center">
@@ -22,11 +22,9 @@
   <img alt="Express 5" src="https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white" />
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white" />
   <img alt="Socket.IO" src="https://img.shields.io/badge/Socket.IO-4-010101?logo=socketdotio&logoColor=white" />
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-optional_cache-DC382D?logo=redis&logoColor=white" />
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-upstash-DC382D?logo=redis&logoColor=white" />
   <img alt="Status" src="https://img.shields.io/badge/status-in_active_development-orange" />
 </p>
-
-> **Straight talk about security:** enChat does **not** have end-to-end encryption yet. Messages travel to the server and sit in MongoDB as plain text. Private photo links and contact checks control *who can reach whom*, not *who can read what*. Please don't use it for anything that must stay hidden from the server owner.
 
 ---
 
@@ -36,28 +34,32 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/dashboard.png" alt="enChat chats dashboard" /></td>
-    <td width="50%"><img src="docs/screenshots/people-discovery.png" alt="enChat people discovery and search" /></td>
+    <td width="33.33%">
+      <img src="docs/screenshots/light-theme.png" alt="enChat chats dashboard" />
+      <p align="center"><sub>Chats Dashboard</sub></p>
+    </td>
+    <td width="33.33%">
+      <img src="docs/screenshots/people-discovery.png" alt="enChat people discovery and search" />
+      <p align="center"><sub>People Discovery</sub></p>
+    </td>
+    <td width="33.33%">
+      <img src="docs/screenshots/direct-messaging.png" alt="enChat real-time direct messaging" />
+      <p align="center"><sub>Real-time Direct Chat</sub></p>
+    </td>
   </tr>
   <tr>
-    <td align="center"><sub>Chats dashboard</sub></td>
-    <td align="center"><sub>People discovery</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/direct-messaging.png" alt="enChat real-time direct messaging" /></td>
-    <td width="50%"><img src="docs/screenshots/profile-privacy.png" alt="enChat profile privacy settings" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Real-time direct chat</sub></td>
-    <td align="center"><sub>Profile and privacy controls</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/light-theme.png" alt="enChat light theme - Sanctuary Quietude" /></td>
-    <td width="50%"><img src="docs/screenshots/dark-theme.png" alt="enChat dark theme - Sanctuary Nocturne" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Light · Sanctuary Quietude</sub></td>
-    <td align="center"><sub>Dark · Sanctuary Nocturne</sub></td>
+    <td width="33.33%">
+      <img src="docs/screenshots/profile-privacy.png" alt="enChat profile privacy settings" />
+      <p align="center"><sub>Profile & Privacy Controls</sub></p>
+    </td>
+    <td width="33.33%">
+      <img src="docs/screenshots/profile.png" alt="enChat profile page" />
+      <p align="center"><sub>Profile Page</sub></p>
+    </td>
+    <td width="33.33%">
+      <img src="docs/screenshots/dark-theme.png" alt="enChat dark theme - Sanctuary Nocturne" />
+      <p align="center"><sub>Dark · Sanctuary Nocturne</sub></p>
+    </td>
   </tr>
 </table>
 

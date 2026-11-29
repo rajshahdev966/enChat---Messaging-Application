@@ -8,7 +8,7 @@ let io
 export const initializeSocket = (httpServer) => {
     io = new Server(httpServer, {
         cors: {
-            origin: env.CLIENT_URL,
+            origin: env.CLIENT_URL?.replace(/\/$/, ""),
             methods: ["GET", "POST"],
             credentials: true,
         },
