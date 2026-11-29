@@ -106,22 +106,11 @@ export default function ChatsPage() {
         <div>
           <h1 className="font-heading text-headline-lg">
             Chats{" "}
-            <span className="ml-1 rounded-full bg-surface-container px-2 py-0.5 align-middle text-label-sm font-normal">
-              {items.length}
-            </span>
           </h1>
           <p className="mt-1 text-body-sm text-outline">
             Your private conversations
           </p>
         </div>
-        <div className="flex gap-1">
-          <button
-            onClick={() => navigate("/app/people")}
-            aria-label="Start new chat"
-            className="grid size-10 place-items-center rounded-full hover:bg-surface-container"
-          >
-            <Icon name="edit-box-line" className="text-xl" />
-          </button>
           <button
             onClick={() => setShowFilters(!showFilters)}
             aria-label="Filter chats"
@@ -129,7 +118,6 @@ export default function ChatsPage() {
           >
             <Icon name="equalizer-2-line" className="text-xl" />
           </button>
-        </div>
       </div>
       <div className="mt-4 flex gap-2 overflow-x-auto pb-1">
         {filters.map(([value, label]) => (

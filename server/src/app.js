@@ -13,6 +13,11 @@ const app = express()
 
 app.use(express.json())
 app.use(cookieParser())
+app.get("/api/health", (req,res)=> {
+    return res.status(200).json({
+        status: "ok"
+    })
+})
 app.use((req, res, next) => {
     res.header("Access-Control-Allow-Origin", env.CLIENT_URL)
     res.header("Access-Control-Allow-Credentials", "true")
