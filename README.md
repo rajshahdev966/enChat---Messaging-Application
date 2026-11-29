@@ -30,8 +30,6 @@
 
 ## 📸 Screenshots
 
-> Replace these with your own captures under `docs/screenshots/`.
-
 <table>
   <tr>
     <td width="33.33%">
